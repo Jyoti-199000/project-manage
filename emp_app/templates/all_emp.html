@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>all_emp</title>
+</head>
+<body>
+    <table class="table">
+  <thead>
+    <tr>
+      <th scope="col">name</th>
+      <th scope="col">salary</th>
+      <th scope="col">bonus</th>
+      <th scope="col">phone</th>
+      <th scope="col">role</th>
+      <th scope="col">department</th>
+      <th scope="col">location</th>
+      <th scope="col">hire date</th>
+    </tr>
+  </thead>
+        {% for emp in employees %}
+  <tbody>
+    
+    <tr>
+      <th scope="row">{{emp.id}}</th>
+      <!-- Display employee details -->
+      <td>{{ emp.name }}</td>
+      <td>{{ emp.salary }}</td>
+      <td>{{ emp.bonus }}</td>
+      <td>{{ emp.phone }}</td>
+      <td>{{ emp.role.name }}</td>
+      <td>{{ emp.department.name }}</td>
+      <td>{{ emp.location }}</td>
+      <td>{{ emp.hire_date }}</td>
+    </tr>
+   
+   
+  </tbody>
+        {% endfor %}
+</table>
+</body>
+</html>
